@@ -1,0 +1,49 @@
+{
+    "name": "silexlabs/flarum-mailing-list",
+    "description": "Use a Flarum 2 forum like a mailing list: background email queue, every reply of followed tags by email, threaded conversations in mail clients.",
+    "type": "flarum-extension",
+    "keywords": ["mailing list", "email", "threading", "queue", "notifications"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Silex Labs",
+            "homepage": "https://www.silexlabs.org"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "flarum/core": "^2.0"
+    },
+    "suggest": {
+        "flarum/subscriptions": "Needed to send every reply of a lurked tag by email.",
+        "flarum/tags": "Needed to send every reply of a lurked tag by email.",
+        "fof/follow-tags": "Needed to send every reply of a lurked tag by email.",
+        "flarum/mentions": "Lets replies point at the post they answer, for finer threading.",
+        "ramon/mail-reply": "Lets people answer by email."
+    },
+    "autoload": {
+        "psr-4": {
+            "SilexLabs\\MailingList\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Mailing List",
+            "category": "feature",
+            "optional-dependencies": [
+                "flarum/approval",
+                "flarum/mentions",
+                "flarum/subscriptions",
+                "flarum/tags",
+                "fof/follow-tags",
+                "ramon/mail-reply"
+            ],
+            "icon": {
+                "name": "fas fa-envelope-open-text",
+                "backgroundColor": "#4a5568",
+                "color": "#fff"
+            }
+        }
+    },
+    "minimum-stability": "stable"
+}
